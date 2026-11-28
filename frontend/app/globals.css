@@ -1,0 +1,299 @@
+
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+.montecarlo-regular {
+  font-family: var(--font-montecarlo), "MonteCarlo", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* =========================================
+   HillWays THEME CONFIGURATION
+   ========================================= */
+
+@theme inline {
+  /* Main Theme Colors */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  /* HillWays Brand Colors */
+  --color-deep-teal: var(--deep-teal);
+  --color-safety-teal: var(--safety-teal);
+  --color-alert-orange: var(--alert-orange);
+  --color-off-white: var(--off-white);
+
+  /* Typography */
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+
+  /* Cards */
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  /* Popovers */
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  /* Primary */
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  /* Secondary */
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  /* Muted */
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  /* Accent */
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  /* Feedback Colors */
+  --color-destructive: var(--destructive);
+  --color-warning: var(--warning);
+
+  /* Borders and Inputs */
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Charts */
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* Sidebar */
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Border Radius */
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* Request Status Colors */
+  --color-status-submitted: var(--status-submitted);
+  --color-status-assigned: var(--status-assigned);
+  --color-status-inprogress: var(--status-inprogress);
+  --color-status-resolved: var(--status-resolved);
+  --color-status-closed: var(--status-closed);
+  --color-status-breached: var(--status-breached);
+}
+
+/* =========================================
+   LIGHT THEME
+   ========================================= */
+
+:root {
+  /* HillWays Brand Palette */
+  --deep-teal: #173B46;
+  --safety-teal: #287C78;
+  --alert-orange: #F2A541;
+  --off-white: #F4F5F1;
+
+  /* Main Background */
+  --background: #F4F5F1;
+  --foreground: #173B46;
+
+  /* Cards */
+  --card: #FFFFFF;
+  --card-foreground: #173B46;
+
+  /* Popovers */
+  --popover: #FFFFFF;
+  --popover-foreground: #173B46;
+
+  /* Primary - Deep Teal */
+  --primary: #173B46;
+  --primary-foreground: #FFFFFF;
+
+  /* Secondary - Safety Teal */
+  --secondary: #287C78;
+  --secondary-foreground: #FFFFFF;
+
+  /* Muted */
+  --muted: #E9EDE9;
+  --muted-foreground: #647477;
+
+  /* Accent - Safety Teal */
+  --accent: #287C78;
+  --accent-foreground: #FFFFFF;
+
+  /* Warning - Alert Orange */
+  --warning: #F2A541;
+
+  /* Destructive - Red */
+  --destructive: #DC4545;
+
+  /* Borders and Inputs */
+  --border: #D9DEDA;
+  --input: #D9DEDA;
+  --ring: #287C78;
+
+  /* Charts */
+  --chart-1: #173B46;
+  --chart-2: #287C78;
+  --chart-3: #F2A541;
+  --chart-4: #647477;
+  --chart-5: #A8B8B2;
+
+  /* Border Radius */
+  --radius: 0.625rem;
+
+  /* Sidebar - Deep Teal */
+  --sidebar: #173B46;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #287C78;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #287C78;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: #31535B;
+  --sidebar-ring: #F2A541;
+
+  /* Request Status Colors */
+  --status-submitted: #647477;
+  --status-assigned: #287C78;
+  --status-inprogress: #F2A541;
+  --status-resolved: #287C78;
+  --status-closed: #647477;
+  --status-breached: #DC4545;
+}
+
+/* =========================================
+   DARK THEME
+   ========================================= */
+
+.dark {
+  /* Brand Colors */
+  --deep-teal: #173B46;
+  --safety-teal: #287C78;
+  --alert-orange: #F2A541;
+  --off-white: #F4F5F1;
+
+  /* Main Background */
+  --background: #102C34;
+  --foreground: #F4F5F1;
+
+  /* Cards */
+  --card: #173B46;
+  --card-foreground: #F4F5F1;
+
+  /* Popovers */
+  --popover: #173B46;
+  --popover-foreground: #F4F5F1;
+
+  /* Primary */
+  --primary: #287C78;
+  --primary-foreground: #FFFFFF;
+
+  /* Secondary */
+  --secondary: #244C53;
+  --secondary-foreground: #F4F5F1;
+
+  /* Muted */
+  --muted: #24434A;
+  --muted-foreground: #B5C3BF;
+
+  /* Accent */
+  --accent: #287C78;
+  --accent-foreground: #FFFFFF;
+
+  /* Feedback Colors */
+  --warning: #F2A541;
+  --destructive: #EF6464;
+
+  /* Borders and Inputs */
+  --border: #31535B;
+  --input: #31535B;
+  --ring: #287C78;
+
+  /* Charts */
+  --chart-1: #173B46;
+  --chart-2: #287C78;
+  --chart-3: #F2A541;
+  --chart-4: #A8B8B2;
+  --chart-5: #647477;
+
+  /* Sidebar */
+  --sidebar: #102C34;
+  --sidebar-foreground: #F4F5F1;
+  --sidebar-primary: #287C78;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #244C53;
+  --sidebar-accent-foreground: #F4F5F1;
+  --sidebar-border: #31535B;
+  --sidebar-ring: #F2A541;
+
+  /* Request Status Colors */
+  --status-submitted: #A8B8B2;
+  --status-assigned: #287C78;
+  --status-inprogress: #F2A541;
+  --status-resolved: #287C78;
+  --status-closed: #647477;
+  --status-breached: #EF6464;
+}
+
+/* =========================================
+   BASE STYLES
+   ========================================= */
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    @apply font-sans;
+  }
+
+  /* Interactive Elements */
+  button,
+  [role="button"],
+  select,
+  summary,
+  a,
+  input[type="submit"],
+  input[type="button"],
+  input[type="reset"],
+  input[type="checkbox"],
+  input[type="radio"],
+  [data-slot="button"],
+  [data-slot="select-trigger"],
+  [data-slot="select-item"],
+  [data-slot="tabs-trigger"],
+  [data-slot="dropdown-menu-item"],
+  [data-slot="dialog-close"] {
+    cursor: pointer;
+  }
+
+  /* Disabled Elements */
+  button:disabled,
+  [role="button"][aria-disabled="true"],
+  input:disabled,
+  [data-disabled] {
+    cursor: not-allowed;
+  }
+}
